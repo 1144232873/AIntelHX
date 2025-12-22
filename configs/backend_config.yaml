@@ -1,0 +1,31 @@
+# Frontend configuration
+# backend_config.yaml
+
+openai:
+  api_key: "your_openai_api_key"
+
+milvus:
+  host: "milvus"
+  port: 19530
+
+elasticsearch:
+  host: "elasticsearch"
+  port: 9200
+
+app:
+  name: "RAG Application"
+  version: "1.0.0"
+
+#database:
+#  type: "PostgreSQL"
+#  host: "db-host"
+#  port: 5432
+#  username: "db_user"
+#  password: "db_password"
+
+
+# logging setting
+logging:
+  enable_info: true
+  enable_warning: true
+  enable_error: true

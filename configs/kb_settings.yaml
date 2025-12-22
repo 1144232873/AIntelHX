@@ -1,0 +1,42 @@
+# 知识库相关配置
+
+# 默认使用的向量库名称
+DEFAULT_KNOWLEDGE_BASE: samples
+
+# 默认向量库/全文检索引擎类型
+# 可选值：["milvus", "es"]
+DEFAULT_VS_TYPE: milvus
+
+# 知识库中单段文本长度(不适用MarkdownHeaderTextSplitter)
+CHUNK_SIZE: 500
+
+# 知识库中相邻文本重合长度(不适用MarkdownHeaderTextSplitter)
+OVERLAP_SIZE: 100
+
+# 向量库类型及对应配置
+kbs_config:
+    milvus:
+        host: localhost
+        port: '19530'
+        user: 'localhost'
+        password: 'Milvus'
+        secure: false
+    milvus_kwargs:
+        search_params:
+            metric_type: L2
+        index_params:
+            metric_type: L2
+            index_type: HNSW
+    es:
+        host: 127.0.0.1
+        port: '9200'
+        index_name: test_index
+        user: ''
+        password: ''
+
+
+# TextSplitter配置项
+
+
+# Embedding模型定制词语的词表文件
+EMBEDDING_KEYWORD_FILE: embedding_keywords.txt
